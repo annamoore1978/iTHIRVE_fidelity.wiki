@@ -18,7 +18,8 @@ The ICC was calculated using Kronenbachs Alpha and scores were discussed by the 
 ## The aim of this analysis is to 
 1. determine if sites become more 'THRIVE like' over the period of implementation. 
 2. determine if the system level (macro, meso or micro) accounts for variation between sites
-3. determine if being a test/control accounts for variation between sites.
+3. determine if the characteristic accounts for variation between sites
+4. determine if being a test/control accounts for variation between sites.
 
 
 ### 1. Interval measure
