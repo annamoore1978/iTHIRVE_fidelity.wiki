@@ -21,13 +21,13 @@ The ICC was calculated using Kronenbachs Alpha and scores were discussed by the 
 3. determine if being a test/control accounts for variation between sites.
 
 
-## 1. Interval measure
+### 1. Interval measure
 - aim to determine how much variability is accounted for by a site'e baseline and after measurements. 
 - GLM with correlated variables as we are measuring the same item
 - model will have ~75 scales, each with a before and after measurement. 
 - how much of the variation is as a result of these measures. 
 
-## 2. Hierarchical model
+### 2. Hierarchical model
 - we have nested scales
 - each of our ~75 scales can be grouped into one of three categories: micro, meso and macro system measures. 
 - we aim to determine if these nested categories account for additional variability within the sites. 
